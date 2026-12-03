@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+  <!-- Three die-cut key tags on a ring: chamfered end, punched hole on the edge, a code window. -->
+  <circle cx="180" cy="58" r="42" fill="none" stroke="#1B1A17" stroke-width="12"/>
+  <g transform="rotate(-26 160 100)"><path d="M136 100 L184 100 L204 120 L204 262 Q204 274 192 274 L128 274 Q116 274 116 262 L116 120 Z" fill="#E8B04A"/><circle cx="160" cy="124" r="12" fill="#ECE8E1"/><rect x="128" y="196" width="64" height="34" rx="6" fill="#1B1A17"/></g>
+  <g transform="rotate(24 200 100)"><path d="M176 100 L224 100 L244 120 L244 262 Q244 274 232 274 L168 274 Q156 274 156 262 L156 120 Z" fill="#9DB58A"/><circle cx="200" cy="124" r="12" fill="#ECE8E1"/><rect x="168" y="196" width="64" height="34" rx="6" fill="#1B1A17"/></g>
+  <g><path d="M156 96 L204 96 L226 118 L226 270 Q226 282 214 282 L146 282 Q134 282 134 270 L134 118 Z" fill="#F08A4B"/><circle cx="180" cy="122" r="12" fill="#ECE8E1"/><rect x="148" y="196" width="64" height="40" rx="6" fill="#1B1A17"/><rect x="157" y="206" width="10" height="20" rx="2" fill="#FFFDF8"/><rect x="175" y="206" width="10" height="20" rx="2" fill="#FFFDF8"/><rect x="193" y="206" width="10" height="20" rx="2" fill="#FFFDF8"/></g>
+</svg>

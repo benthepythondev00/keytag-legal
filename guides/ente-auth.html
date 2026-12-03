@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Export from Ente Auth to Keytag | Keytag</title>
+  <meta name="description" content="Move your 2FA TOTP codes from Ente Auth to Keytag on iPhone using Ente Auth's Plain text otpauth:// export file.">
+  <meta name="apple-itunes-app" content="app-id=6840353388">
+  <link rel="canonical" href="https://benthepythondev00.github.io/keytag-legal/guides/ente-auth.html">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Move from Ente Auth to Keytag">
+  <meta property="og:description" content="Export Plain text otpauth:// links from Ente Auth and open them directly in Keytag on iPhone.">
+  <meta property="og:url" content="https://benthepythondev00.github.io/keytag-legal/guides/ente-auth.html">
+  <meta property="og:image" content="https://benthepythondev00.github.io/keytag-legal/og-card.png">
+  <link rel="stylesheet" href="../site.css">
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PQG7BMFT');</script>
+  <!-- End Google Tag Manager -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to export from Ente Auth to Keytag",
+    "description": "Step-by-step instructions to move 2FA TOTP codes from Ente Auth to Keytag on iPhone.",
+    "author": { "@type": "Person", "name": "Ben Jonas Goedeke" },
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "mainEntityOfPage": "https://benthepythondev00.github.io/keytag-legal/guides/ente-auth.html",
+    "image": "https://benthepythondev00.github.io/keytag-legal/og-card.png",
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Keytag", "item": "https://benthepythondev00.github.io/keytag-legal/" },
+        { "@type": "ListItem", "position": 2, "name": "Import guides", "item": "https://benthepythondev00.github.io/keytag-legal/guides/" },
+        { "@type": "ListItem", "position": 3, "name": "Ente Auth", "item": "https://benthepythondev00.github.io/keytag-legal/guides/ente-auth.html" }
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQG7BMFT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand-link" href="../index.html">
+        <img class="brand-icon" src="../icon.png" alt="Keytag app icon" width="34" height="34">
+        <span>Keytag</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../compare.html">Compare</a>
+        <a href="index.html" aria-current="page">Import guides</a>
+        <a href="../support.html">Support</a>
+        <a href="../privacy.html">Privacy</a>
+        <a class="nav-cta" href="https://apps.apple.com/app/id6840353388" data-track="nav_app_store">App Store</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="doc-main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Keytag</a>
+        <span aria-hidden="true">/</span>
+        <a href="index.html">Import guides</a>
+        <span aria-hidden="true">/</span>
+        <span>Ente Auth</span>
+      </nav>
+
+      <header class="doc-header">
+        <h1>Move from Ente Auth to Keytag</h1>
+        <p class="doc-date">Checked 3 December 2026</p>
+        <p class="lead">Ente Auth's Plain text export outputs one standard <code>otpauth://</code> link per line. Keytag opens that file directly under <strong>Settings &gt; Export your codes &gt; Open an export file</strong>.</p>
+      </header>
+
+      <article class="doc-body">
+        <dl class="spec-dl">
+          <div>
+            <dt>Format read</dt>
+            <dd>Ente Auth Plain text (<code>otpauth://</code> links, one per line)</dd>
+          </div>
+          <div>
+            <dt>Where in Keytag</dt>
+            <dd>Settings &gt; Export your codes &gt; Open an export file</dd>
+          </div>
+          <div>
+            <dt>Encrypted Ente JSON</dt>
+            <dd>Detected cleanly; choose Plain text for transfer</dd>
+          </div>
+        </dl>
+
+        <h2>Step 1: Export a Plain text file from Ente Auth</h2>
+        <ol>
+          <li>Open Ente Auth and open the side menu, then tap <strong>Data &gt; Export codes</strong>.</li>
+          <li>Choose <strong>Plain text</strong> (not Encrypted) for this one-time migration.</li>
+          <li>Save the <code>.txt</code> file directly to <strong>On My iPhone</strong> in the Files app.</li>
+        </ol>
+
+        <h2>Step 2: Open the file in Keytag</h2>
+        <ol>
+          <li>Open Keytag on your iPhone and go to <strong>Settings &gt; Export your codes</strong>.</li>
+          <li>Scroll to <strong>Open an export file</strong> and tap <strong>Choose file</strong>.</li>
+          <li>Select the Ente Auth <code>.txt</code> file. Keytag imports every TOTP link on-device, skips any codes already in Keytag, and reports how many were added.</li>
+        </ol>
+
+        <h2>Step 3: Confirm codes and delete the plain-text file</h2>
+        <ol>
+          <li>Compare a few 6-digit codes between Ente Auth and Keytag to verify they match.</li>
+          <li>Open the Files app, delete the plain-text export file right away, and empty <strong>Recently Deleted</strong>.</li>
+          <li>Optional: save an encrypted backup from Keytag under <strong>Settings &gt; Export your codes &gt; Encrypted file</strong>.</li>
+        </ol>
+
+        <div class="warn-box">
+          <p><strong>If you picked Ente's encrypted JSON:</strong> Encrypted Ente exports contain <code>kdfParams</code> and <code>encryptedData</code>. Keytag detects that format and asks you to use Ente's Plain text option instead.</p>
+        </div>
+
+        <p class="note">Not affiliated with Ente. Other guides: <a href="google-authenticator.html">Google Authenticator</a>, <a href="2fas.html">2FAS Auth</a>, <a href="aegis.html">Aegis</a>, <a href="proton-authenticator.html">Proton Authenticator</a>, <a href="bitwarden.html">Bitwarden</a>.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-wordmark">Keytag</div>
+          <p>Free iPhone TOTP two-step sign-in codes with open export and no subscription. Made by Ben Jonas Goedeke. Not affiliated with Google or Microsoft.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Guides and comparisons</div>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../compare.html">Honest 2FA comparison</a></li>
+            <li><a href="index.html">All 6 import guides</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Legal and help</div>
+          <ul class="footer-links">
+            <li><a href="../privacy.html">Privacy policy</a></li>
+            <li><a href="../terms.html">Terms of use</a></li>
+            <li><a href="../support.html">Support and contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ben Jonas Goedeke</span>
+        <span>Updated 3 December 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | Keytag: TOTP 2FA Codes</title>
+  <meta name="description" content="How Keytag handles your 2FA codes, iPhone Keychain storage, camera and photo picker access, optional encrypted iCloud backup, and purchases.">
+  <meta name="apple-itunes-app" content="app-id=6840353388">
+  <link rel="canonical" href="https://benthepythondev00.github.io/keytag-legal/privacy.html">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Privacy Policy | Keytag: TOTP 2FA Codes">
+  <meta property="og:description" content="Your 2FA codes stay in your iPhone Keychain. No account, no code server, no ads, and no tracking in the Keytag iOS app.">
+  <meta property="og:url" content="https://benthepythondev00.github.io/keytag-legal/privacy.html">
+  <meta property="og:image" content="https://benthepythondev00.github.io/keytag-legal/og-card.png">
+  <link rel="stylesheet" href="site.css">
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PQG7BMFT');</script>
+  <!-- End Google Tag Manager -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy for Keytag: TOTP 2FA Codes",
+    "url": "https://benthepythondev00.github.io/keytag-legal/privacy.html",
+    "dateModified": "2026-12-03",
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Keytag", "item": "https://benthepythondev00.github.io/keytag-legal/" },
+        { "@type": "ListItem", "position": 2, "name": "Privacy policy", "item": "https://benthepythondev00.github.io/keytag-legal/privacy.html" }
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQG7BMFT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand-link" href="index.html">
+        <img class="brand-icon" src="icon.png" alt="Keytag app icon" width="34" height="34">
+        <span>Keytag</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="compare.html">Compare</a>
+        <a href="guides/index.html">Import guides</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a class="nav-cta" href="https://apps.apple.com/app/id6840353388" data-track="nav_app_store">App Store</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="doc-main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Keytag</a>
+        <span aria-hidden="true">/</span>
+        <span>Privacy policy</span>
+      </nav>
+
+      <header class="doc-header">
+        <h1>Privacy policy</h1>
+        <p class="doc-date">Last updated 3 December 2026</p>
+      </header>
+
+      <article class="doc-body">
+        <div class="summary-box">
+          <p><strong>The short version.</strong> The two-step sign-in codes you add to Keytag stay in your iPhone Keychain on your device. We run no server for your codes, require no account, and cannot read your secrets. The iOS app contains no advertising, no tracking, and no analytics SDK. If you email us for support, that email is the only thing we receive.</p>
+        </div>
+
+        <h2>1. Who is responsible</h2>
+        <p>Keytag: TOTP 2FA Codes is developed and operated by Ben Jonas Goedeke, an independent developer based in the European Union (Bulgaria). Keytag is not affiliated with Google, Microsoft, Twilio, or any website it generates codes for. For any privacy question or request, email <a href="mailto:benthepythondev0@gmail.com">benthepythondev0@gmail.com</a>.</p>
+
+        <h2>2. Your codes and what stays on your iPhone</h2>
+        <p>Every setup key, issuer name, account label, and TOTP parameter (digits, period, hash algorithm) is stored inside the iOS Keychain on your iPhone using Apple's <code>kSecAttrAccessibleWhenUnlockedThisDeviceOnly</code> accessibility class. That setting means:</p>
+        <ul>
+          <li>Your codes are readable only while your iPhone is unlocked.</li>
+          <li>Your codes are not copied to iCloud Keychain and are not included in unencrypted iPhone backups.</li>
+          <li>We never receive, see, or store a copy of your codes or setup keys.</li>
+        </ul>
+        <p>Keytag keeps only non-secret app preferences (such as whether you finished the welcome screen and your local Pro unlock flag) in local app storage on your iPhone.</p>
+
+        <h2>3. Camera and photo picker access</h2>
+        <ul>
+          <li><strong>Camera:</strong> Keytag requests camera permission only after you tap "Scan the QR code". Video frames are scanned for QR codes strictly on your iPhone in memory and are never recorded, saved, or uploaded.</li>
+          <li><strong>Photo or screenshot:</strong> Picking a screenshot of a QR code uses the iOS system photo picker, which shares only the single image you choose without requesting access to your photo library. The image is decoded on your iPhone and its temporary cache copy is deleted immediately.</li>
+        </ul>
+
+        <h2>4. Exports and imports</h2>
+        <p>When you export your codes (as an encrypted AES-256-GCM file, a plain text <code>otpauth://</code> links file, or an on-screen QR code), the export is generated locally on your iPhone. A saved file goes only to the destination you choose in the iOS share sheet or Files app. When you import a file from another authenticator app, Keytag parses the file locally on your iPhone and never uploads it.</p>
+
+        <h2>5. Optional encrypted iCloud backup (when enabled)</h2>
+        <p>By default, iCloud backup is off and your codes never leave your iPhone. When encrypted iCloud backup is available and you choose to turn it on:</p>
+        <ul>
+          <li>Keytag derives an encryption key on your iPhone from a backup password only you know using scrypt (N=32768, r=8, p=1) and seals your codes with XChaCha20-Poly1305.</li>
+          <li>Only that encrypted envelope is written to your personal Apple iCloud (CloudKit private database) under your Apple Account.</li>
+          <li>Your backup password never leaves your iPhone and is never stored. Neither we nor Apple can read your backup or reset a lost password.</li>
+        </ul>
+
+        <h2>6. Over-the-air JavaScript updates</h2>
+        <p>The iOS app uses Expo Updates (<code>expo-updates</code>, operated by 650 Industries, Inc., United States) to check for JavaScript bug fixes, wording fixes, and image updates. That check sends standard technical request information (app version, update channel, platform, and IP address) to Expo's update servers. It never sends your codes, account names, or secrets. Keytag continues generating codes normally with no internet connection.</p>
+
+        <h2>7. In-app purchases (when Pro is offered)</h2>
+        <p>Version 1.0 of Keytag is completely free and sells no in-app purchase. When optional one-time Pro extras become available, payments are processed exclusively by Apple through the App Store; we never see your card details or Apple Account.</p>
+        <p>To check whether a one-time Pro purchase is active or restored on your device, Keytag communicates with RevenueCat (RevenueCat, Inc., United States) only when configured for purchases. RevenueCat receives an anonymous app user identifier, app and iOS version, App Store country, IP address, and purchase receipt status. RevenueCat never receives any of your 2FA codes or account labels.</p>
+        <p>If you request a refund through Apple, you agree that we may share information about your use of Keytag with Apple to help it decide the request. This never includes your codes or setup keys.</p>
+
+        <h2>8. This website (keytag-legal)</h2>
+        <p>This website is separate from the Keytag iOS app and is hosted on GitHub Pages (GitHub, Inc., United States), which processes standard server access logs such as IP address and browser user agent.</p>
+        <p>To measure which public guides or referrals bring visitors to Keytag's App Store page, this website loads Google Tag Manager (<code>GTM-PQG7BMFT</code>, Google Ireland Limited / Google LLC) and stores referral parameters from the page URL (<code>gclid</code>, <code>utm_source</code>, <code>utm_medium</code>, <code>utm_campaign</code>, <code>utm_term</code>, <code>utm_content</code>) temporarily in your browser's <code>sessionStorage</code> until you close the tab. This website measurement never connects to your iPhone app or your 2FA codes.</p>
+
+        <h2>9. Support emails</h2>
+        <p>If you write to <a href="mailto:benthepythondev0@gmail.com">benthepythondev0@gmail.com</a>, we use your email address and message only to reply and help resolve your issue. Please never send your setup keys, QR screenshots, or unencrypted export files by email. Support emails are kept only as long as needed to handle the conversation and follow-ups, and you can ask us to delete them at any time.</p>
+
+        <h2>10. Deleting your data and your rights</h2>
+        <p>You can remove any code inside Keytag using Edit, or delete all local codes and preferences immediately by deleting the Keytag app from your iPhone. Under the GDPR and applicable privacy laws, you have the right to access, correct, or erase any personal data we hold (such as support emails), object to processing, or lodge a complaint with your local data protection authority. Write to <a href="mailto:benthepythondev0@gmail.com">benthepythondev0@gmail.com</a> for any request.</p>
+
+        <h2>11. Children</h2>
+        <p>Keytag is a general-purpose utility and does not knowingly collect personal information from children.</p>
+
+        <h2>12. Changes to this policy</h2>
+        <p>If this policy changes, we will update this page and its "Last updated" date before the change takes effect.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-wordmark">Keytag</div>
+          <p>Free iPhone TOTP two-step sign-in codes with open export and no subscription. Made by Ben Jonas Goedeke. Not affiliated with Google or Microsoft.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Guides and comparisons</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="compare.html">Honest 2FA comparison</a></li>
+            <li><a href="guides/index.html">All 6 import guides</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Legal and help</div>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="terms.html">Terms of use</a></li>
+            <li><a href="support.html">Support and contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ben Jonas Goedeke</span>
+        <span>Updated 3 December 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js" defer></script>
+</body>
+</html>

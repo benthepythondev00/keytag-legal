@@ -1,0 +1,27 @@
+# Keytag: TOTP 2FA Codes
+
+> Free iPhone TOTP two-step verification authenticator with unlimited codes, no account, no subscription, and free export in open formats. Independent developer: Ben Jonas Goedeke. Not affiliated with Google or Microsoft.
+
+## Core facts
+- Platform: iOS (App Store ID 6840353388, bundle ID com.benthepythondev.keytag)
+- Pricing: Free core permanently (unlimited codes, tap to copy, 6 rival importers, 3 open export formats). No weekly plan, no subscription, no trial.
+- Storage: iOS Keychain (kSecAttrAccessibleWhenUnlockedThisDeviceOnly) on-device only. Works completely offline (RFC 6238 TOTP).
+- Export formats (free): Encrypted JSON (scrypt + AES-256-GCM), plain otpauth:// links file, per-account QR code.
+- Import formats supported: Google Authenticator transfer QR (otpauth-migration://), 2FAS (.2fas JSON or otpauth links), Aegis (plain JSON vault), Ente Auth (plain text otpauth links), Proton Authenticator (unencrypted JSON v1), Bitwarden Password Manager & Bitwarden Authenticator (unencrypted JSON, TOTP only).
+- Support email: benthepythondev0@gmail.com
+
+## Pages
+- [Home & FAQ](https://benthepythondev00.github.io/keytag-legal/): Product overview, interactive TOTP preview, honest comparison, and plain-words FAQ.
+- [iPhone 2FA Comparison](https://benthepythondev00.github.io/keytag-legal/compare.html): Dated December 2026 comparison against Apple Passwords, Google Authenticator, Microsoft Authenticator, Twilio Authy, 2FAS, Ente Auth, and Proton Authenticator.
+- [Privacy Policy](https://benthepythondev00.github.io/keytag-legal/privacy.html): Full breakdown of Keychain storage, camera/photo picker handling, Expo OTA updates, and website measurement.
+- [Terms of Use](https://benthepythondev00.github.io/keytag-legal/terms.html): Free core terms, backups, Apple Standard EULA, and contact details.
+- [Support](https://benthepythondev00.github.io/keytag-legal/support.html): Troubleshooting, new-iPhone transfer instructions, and email contact.
+
+## Import guides
+- [All 6 Import Guides](https://benthepythondev00.github.io/keytag-legal/guides/)
+- [Google Authenticator to Keytag](https://benthepythondev00.github.io/keytag-legal/guides/google-authenticator.html)
+- [2FAS Auth to Keytag](https://benthepythondev00.github.io/keytag-legal/guides/2fas.html)
+- [Aegis Authenticator to Keytag](https://benthepythondev00.github.io/keytag-legal/guides/aegis.html)
+- [Ente Auth to Keytag](https://benthepythondev00.github.io/keytag-legal/guides/ente-auth.html)
+- [Proton Authenticator to Keytag](https://benthepythondev00.github.io/keytag-legal/guides/proton-authenticator.html)
+- [Bitwarden to Keytag](https://benthepythondev00.github.io/keytag-legal/guides/bitwarden.html)

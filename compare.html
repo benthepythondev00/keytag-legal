@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2FA Authenticator Comparison for iPhone (December 2026) | Keytag</title>
+  <meta name="description" content="Honest December 2026 comparison of iPhone 2FA authenticators: Keytag, Apple Passwords, Google Authenticator, Microsoft Authenticator, Twilio Authy, 2FAS, Ente Auth, and Proton.">
+  <meta name="apple-itunes-app" content="app-id=6840353388">
+  <link rel="canonical" href="https://benthepythondev00.github.io/keytag-legal/compare.html">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="iPhone 2FA Authenticator Comparison (December 2026)">
+  <meta property="og:description" content="Pricing, account lock-in, open export formats, and when Apple's built-in Passwords app is already enough.">
+  <meta property="og:url" content="https://benthepythondev00.github.io/keytag-legal/compare.html">
+  <meta property="og:image" content="https://benthepythondev00.github.io/keytag-legal/og-card.png">
+  <link rel="stylesheet" href="site.css">
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PQG7BMFT');</script>
+  <!-- End Google Tag Manager -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "2FA Authenticator Comparison for iPhone (December 2026)",
+    "description": "Factual comparison of Keytag against Apple Passwords, Google Authenticator, Microsoft Authenticator, Twilio Authy, 2FAS, Ente Auth, and Proton Authenticator.",
+    "author": {
+      "@type": "Person",
+      "name": "Ben Jonas Goedeke"
+    },
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "mainEntityOfPage": "https://benthepythondev00.github.io/keytag-legal/compare.html",
+    "image": "https://benthepythondev00.github.io/keytag-legal/og-card.png"
+  }
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQG7BMFT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand-link" href="index.html">
+        <img class="brand-icon" src="icon.png" alt="Keytag app icon" width="34" height="34">
+        <span>Keytag</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="compare.html" aria-current="page">Compare</a>
+        <a href="guides/index.html">Import guides</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+        <a class="nav-cta" href="https://apps.apple.com/app/id6840353388" data-track="nav_app_store">App Store</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="doc-main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Keytag</a>
+        <span aria-hidden="true">/</span>
+        <span>Comparison</span>
+      </nav>
+
+      <header class="doc-header">
+        <h1>iPhone 2FA authenticator comparison</h1>
+        <p class="doc-date">Checked 3 December 2026 by Ben Jonas Goedeke (maker of Keytag)</p>
+        <p class="lead">Every app below generates standard RFC 6238 6-digit sign-in codes. The real differences are subscriptions, whether an account is required, and how cleanly you can leave with your codes later.</p>
+      </header>
+
+      <div class="table-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th scope="col">App</th>
+              <th scope="col">Price and subscriptions</th>
+              <th scope="col">Account required</th>
+              <th scope="col">Open file export</th>
+              <th scope="col">Works offline</th>
+              <th scope="col">Notable trade-off</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="is-keytag">
+              <th scope="row">Keytag</th>
+              <td>Free core forever. No subscription, no weekly plan, no trial. Optional future one-time Pro extras.</td>
+              <td>No</td>
+              <td>Yes: AES-256-GCM JSON, plain <code>otpauth://</code> file, per-account QR</td>
+              <td>Yes</td>
+              <td>iPhone-focused; Watch, widget, and encrypted iCloud backup still in testing</td>
+            </tr>
+            <tr>
+              <th scope="row">Apple Passwords</th>
+              <td>Free, built into iOS 18+</td>
+              <td>Apple Account for sync</td>
+              <td>Apple credential export only</td>
+              <td>Yes</td>
+              <td>Stores passwords and 2FA codes in the same vault</td>
+            </tr>
+            <tr>
+              <th scope="row">Google Authenticator</th>
+              <td>Free</td>
+              <td>Optional Google account</td>
+              <td>Transfer QR codes only (<code>otpauth-migration://</code>)</td>
+              <td>Yes</td>
+              <td>No plain text or encrypted file export; requires scanning batches of QRs to leave</td>
+            </tr>
+            <tr>
+              <th scope="row">Microsoft Authenticator</th>
+              <td>Free</td>
+              <td>Microsoft account for backup</td>
+              <td>No open TOTP export</td>
+              <td>Yes (TOTP)</td>
+              <td>Tied to Microsoft ecosystem; moving TOTP codes out requires re-enrolling sites</td>
+            </tr>
+            <tr>
+              <th scope="row">Twilio Authy</th>
+              <td>Free</td>
+              <td>Phone number required</td>
+              <td>No official export</td>
+              <td>Yes</td>
+              <td>Desktop apps discontinued; new-device recovery can require an older active device</td>
+            </tr>
+            <tr>
+              <th scope="row">2FAS Auth</th>
+              <td>Free, open source</td>
+              <td>No (optional iCloud)</td>
+              <td>Yes (<code>.2fas</code> JSON)</td>
+              <td>Yes</td>
+              <td>Rejects some rival JSON exports directly; strong choice if you want open source plus browser autofill</td>
+            </tr>
+            <tr>
+              <th scope="row">Ente Auth</th>
+              <td>Free, open source</td>
+              <td>Optional Ente account for cloud sync</td>
+              <td>Yes (plain text <code>otpauth://</code> or encrypted)</td>
+              <td>Yes</td>
+              <td>Strong choice if you need Android, Windows, Linux, and web sync today</td>
+            </tr>
+            <tr>
+              <th scope="row">Proton Authenticator</th>
+              <td>Free, open source</td>
+              <td>Optional Proton account</td>
+              <td>Yes (JSON, plain or encrypted)</td>
+              <td>Yes</td>
+              <td>Strong choice if you already use Proton Pass and Proton Drive across platforms</td>
+            </tr>
+            <tr>
+              <th scope="row">Weekly-plan clones</th>
+              <td>Commonly $5.99 to $14.90 per week after 3-day trial</td>
+              <td>Usually none</td>
+              <td>Often restricted or behind paywall</td>
+              <td>Yes</td>
+              <td>Frequent 1-star App Store reviews citing unexpected weekly charges and locked codes</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <article class="doc-body" style="margin-top: 36px;">
+        <h2>When Apple Passwords is already enough</h2>
+        <p>You do not need a third-party authenticator app if you only use iPhone, iPad, and Mac, already keep all of your logins in Apple Passwords with iCloud Keychain, and want Safari to fill both your password and your 6-digit code automatically. That setup is free, built in, and saves taps.</p>
+        <p>A dedicated authenticator like Keytag makes sense when you prefer keeping your second factor separate from your password manager, want a plain encrypted file you control outside iCloud Keychain, or share a work device where you do not sign into personal iCloud.</p>
+
+        <h2>When another open-source app fits better than Keytag</h2>
+        <ul>
+          <li><strong>Need Android, Windows, and Linux sync today:</strong> choose Ente Auth or Proton Authenticator. Keytag is built for iPhone first.</li>
+          <li><strong>Need Microsoft Entra push approvals for work:</strong> keep Microsoft Authenticator for those work logins; standard 6-digit TOTP codes can live in Keytag.</li>
+          <li><strong>Need a browser extension to pull codes on desktop:</strong> 2FAS Auth offers a companion browser extension alongside iOS.</li>
+        </ul>
+
+        <h2>Why we built Keytag anyway</h2>
+        <p>Many people searching the App Store for an authenticator land on weekly-subscription clones charging $5.99 to $14.90 a week, or get stuck inside apps that cannot export plain files when switching phones. Keytag combines four things in one plain iPhone utility: zero account required, permanent free export in three open formats, built-in readers for six rival export formats, and plain words with large readable digits.</p>
+
+        <h2>Sources checked (December 2026)</h2>
+        <ul>
+          <li><a href="https://support.apple.com/guide/iphone/automatically-fill-in-verification-codes-ipha6173c19f/ios" rel="noopener">Apple Support: Automatically fill in verification codes on iPhone</a></li>
+          <li><a href="https://apps.apple.com/us/app/google-authenticator/id388497605" rel="noopener">Google Authenticator on the App Store</a></li>
+          <li><a href="https://apps.apple.com/us/app/microsoft-authenticator/id983156458" rel="noopener">Microsoft Authenticator on the App Store</a></li>
+          <li><a href="https://apps.apple.com/us/app/twilio-authy/id494168017" rel="noopener">Twilio Authy on the App Store</a></li>
+          <li><a href="https://apps.apple.com/us/app/2fa-authenticator-2fas/id1217793794" rel="noopener">2FA Authenticator (2FAS) on the App Store</a></li>
+          <li><a href="https://apps.apple.com/us/app/ente-auth-2fa-authenticator/id6444121398" rel="noopener">Ente Auth on the App Store</a></li>
+          <li><a href="https://apps.apple.com/us/app/proton-authenticator-2fa/id6741758667" rel="noopener">Proton Authenticator on the App Store</a></li>
+        </ul>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-wordmark">Keytag</div>
+          <p>Free iPhone TOTP two-step sign-in codes with open export and no subscription. Made by Ben Jonas Goedeke. Not affiliated with Google or Microsoft.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Guides and comparisons</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="compare.html">Honest 2FA comparison</a></li>
+            <li><a href="guides/index.html">All 6 import guides</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Legal and help</div>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="terms.html">Terms of use</a></li>
+            <li><a href="support.html">Support and contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ben Jonas Goedeke</span>
+        <span>Updated 3 December 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js" defer></script>
+</body>
+</html>

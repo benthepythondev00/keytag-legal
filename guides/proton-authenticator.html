@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Export from Proton Authenticator to Keytag | Keytag</title>
+  <meta name="description" content="Move your 2FA TOTP codes from Proton Authenticator to Keytag on iPhone using an unencrypted Proton JSON backup.">
+  <meta name="apple-itunes-app" content="app-id=6840353388">
+  <link rel="canonical" href="https://benthepythondev00.github.io/keytag-legal/guides/proton-authenticator.html">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Move from Proton Authenticator to Keytag">
+  <meta property="og:description" content="Export your unencrypted Proton Authenticator JSON backup and bring your TOTP codes into Keytag on iPhone.">
+  <meta property="og:url" content="https://benthepythondev00.github.io/keytag-legal/guides/proton-authenticator.html">
+  <meta property="og:image" content="https://benthepythondev00.github.io/keytag-legal/og-card.png">
+  <link rel="stylesheet" href="../site.css">
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PQG7BMFT');</script>
+  <!-- End Google Tag Manager -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to export from Proton Authenticator to Keytag",
+    "description": "Step-by-step guide to move 2FA TOTP codes from Proton Authenticator to Keytag on iPhone.",
+    "author": { "@type": "Person", "name": "Ben Jonas Goedeke" },
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "mainEntityOfPage": "https://benthepythondev00.github.io/keytag-legal/guides/proton-authenticator.html",
+    "image": "https://benthepythondev00.github.io/keytag-legal/og-card.png",
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Keytag", "item": "https://benthepythondev00.github.io/keytag-legal/" },
+        { "@type": "ListItem", "position": 2, "name": "Import guides", "item": "https://benthepythondev00.github.io/keytag-legal/guides/" },
+        { "@type": "ListItem", "position": 3, "name": "Proton Authenticator", "item": "https://benthepythondev00.github.io/keytag-legal/guides/proton-authenticator.html" }
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQG7BMFT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand-link" href="../index.html">
+        <img class="brand-icon" src="../icon.png" alt="Keytag app icon" width="34" height="34">
+        <span>Keytag</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../compare.html">Compare</a>
+        <a href="index.html" aria-current="page">Import guides</a>
+        <a href="../support.html">Support</a>
+        <a href="../privacy.html">Privacy</a>
+        <a class="nav-cta" href="https://apps.apple.com/app/id6840353388" data-track="nav_app_store">App Store</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="doc-main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Keytag</a>
+        <span aria-hidden="true">/</span>
+        <a href="index.html">Import guides</a>
+        <span aria-hidden="true">/</span>
+        <span>Proton Authenticator</span>
+      </nav>
+
+      <header class="doc-header">
+        <h1>Move from Proton Authenticator to Keytag</h1>
+        <p class="doc-date">Checked 3 December 2026</p>
+        <p class="lead">Keytag's Proton parser reads Proton Authenticator's version 1 JSON backup format directly, including custom entry names when the embedded <code>otpauth://</code> URI does not include a label.</p>
+      </header>
+
+      <article class="doc-body">
+        <dl class="spec-dl">
+          <div>
+            <dt>Format read</dt>
+            <dd>Unencrypted Proton Authenticator JSON (<code>version: 1</code>)</dd>
+          </div>
+          <div>
+            <dt>Password-protected exports</dt>
+            <dd>Detected automatically; export without a password first</dd>
+          </div>
+          <div>
+            <dt>Custom labels</dt>
+            <dd>Preserved from each entry's <code>content.name</code> field</dd>
+          </div>
+        </dl>
+
+        <h2>Step 1: Export an unencrypted backup from Proton Authenticator</h2>
+        <ol>
+          <li>Open Proton Authenticator and open <strong>Settings</strong>.</li>
+          <li>Tap <strong>Export</strong> and choose to export as an unencrypted JSON file (without setting a password) for this migration.</li>
+          <li>Save the JSON file locally to <strong>On My iPhone</strong> in the Files app.</li>
+        </ol>
+
+        <h2>Step 2: Import into Keytag</h2>
+        <ol>
+          <li>Open Keytag on your iPhone and select the exported Proton JSON file.</li>
+          <li>Keytag detects Proton's JSON structure automatically, parses every <code>entry_type: "Totp"</code> URI, keeps your custom entry names, and skips any accounts already in Keytag.</li>
+          <li>If you select a password-locked Proton backup (containing <code>salt</code> and encrypted <code>content</code>), Keytag flags it as encrypted so you can re-export without a password.</li>
+        </ol>
+
+        <h2>Step 3: Check codes and remove the temporary file</h2>
+        <ol>
+          <li>Verify two or three live 6-digit codes match between Proton Authenticator and Keytag.</li>
+          <li>Open the Files app, delete the unencrypted JSON export, and empty <strong>Recently Deleted</strong>.</li>
+        </ol>
+
+        <div class="warn-box">
+          <p><strong>What gets skipped:</strong> Steam Guard entries (<code>entry_type: "Steam"</code>) are skipped cleanly because Keytag generates standard RFC 6238 TOTP codes only.</p>
+        </div>
+
+        <p class="note">Not affiliated with Proton. Other guides: <a href="google-authenticator.html">Google Authenticator</a>, <a href="2fas.html">2FAS Auth</a>, <a href="aegis.html">Aegis</a>, <a href="ente-auth.html">Ente Auth</a>, <a href="bitwarden.html">Bitwarden</a>.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-wordmark">Keytag</div>
+          <p>Free iPhone TOTP two-step sign-in codes with open export and no subscription. Made by Ben Jonas Goedeke. Not affiliated with Google or Microsoft.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Guides and comparisons</div>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../compare.html">Honest 2FA comparison</a></li>
+            <li><a href="index.html">All 6 import guides</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Legal and help</div>
+          <ul class="footer-links">
+            <li><a href="../privacy.html">Privacy policy</a></li>
+            <li><a href="../terms.html">Terms of use</a></li>
+            <li><a href="../support.html">Support and contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ben Jonas Goedeke</span>
+        <span>Updated 3 December 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../site.js" defer></script>
+</body>
+</html>

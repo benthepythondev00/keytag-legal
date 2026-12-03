@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support and Help | Keytag: TOTP 2FA Codes</title>
+  <meta name="description" content="Get help with Keytag: TOTP 2FA Codes. Troubleshooting rejected codes, moving to a new iPhone, importing from rival authenticators, and direct email support.">
+  <meta name="apple-itunes-app" content="app-id=6840353388">
+  <link rel="canonical" href="https://benthepythondev00.github.io/keytag-legal/support.html">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Support and Help | Keytag: TOTP 2FA Codes">
+  <meta property="og:description" content="Troubleshooting, migration guides, and direct human support for Keytag on iPhone.">
+  <meta property="og:url" content="https://benthepythondev00.github.io/keytag-legal/support.html">
+  <meta property="og:image" content="https://benthepythondev00.github.io/keytag-legal/og-card.png">
+  <link rel="stylesheet" href="site.css">
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PQG7BMFT');</script>
+  <!-- End Google Tag Manager -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Keytag Support",
+    "url": "https://benthepythondev00.github.io/keytag-legal/support.html",
+    "dateModified": "2026-12-03",
+    "mainEntity": {
+      "@type": "Organization",
+      "name": "Ben Jonas Goedeke",
+      "email": "benthepythondev0@gmail.com"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQG7BMFT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand-link" href="index.html">
+        <img class="brand-icon" src="icon.png" alt="Keytag app icon" width="34" height="34">
+        <span>Keytag</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="compare.html">Compare</a>
+        <a href="guides/index.html">Import guides</a>
+        <a href="support.html" aria-current="page">Support</a>
+        <a href="privacy.html">Privacy</a>
+        <a class="nav-cta" href="https://apps.apple.com/app/id6840353388" data-track="nav_app_store">App Store</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="doc-main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Keytag</a>
+        <span aria-hidden="true">/</span>
+        <span>Support</span>
+      </nav>
+
+      <header class="doc-header">
+        <h1>Help and contact</h1>
+        <p class="lead">Write directly to <a href="mailto:benthepythondev0@gmail.com">benthepythondev0@gmail.com</a>. A real person reads every message, usually within two working days.</p>
+      </header>
+
+      <article class="doc-body">
+        <div class="warn-box">
+          <p><strong>Keep your secrets private.</strong> Never include your Base32 setup keys, QR code screenshots, or unencrypted export files in a support email. Tell us which website or app you are importing from and the exact error message you saw.</p>
+        </div>
+
+        <h2>A website rejected my 6-digit code</h2>
+        <p>Time-based codes (TOTP) depend on your iPhone's clock matching real UTC time within 30 seconds. Open iPhone <strong>Settings &gt; General &gt; Date &amp; Time</strong> and turn on <strong>Set Automatically</strong>. If the code is still rejected, check whether you added the code using a screenshot or typed key that had a typo (setup keys only contain letters A to Z and digits 2 to 7).</p>
+
+        <h2>How do I move my codes to a new iPhone?</h2>
+        <ol>
+          <li>On your current iPhone, open Keytag and tap <strong>Settings &gt; Export your codes</strong>.</li>
+          <li>Choose <strong>Encrypted file</strong>, pick a passphrase of at least 8 characters, write it down, and save the <code>keytag-codes-YYYY-MM-DD-encrypted.json</code> file to Files or AirDrop it to your new iPhone.</li>
+          <li>On your new iPhone, install Keytag, open <strong>Settings &gt; Export your codes &gt; Open an export file</strong>, pick the file, and enter your passphrase.</li>
+          <li>Verify that two or three accounts show the exact same 6-digit code on both phones before wiping the old device.</li>
+        </ol>
+
+        <h2>How do I import codes from another authenticator?</h2>
+        <p>Follow the dedicated step-by-step guide for your current app:</p>
+        <ul>
+          <li><a href="guides/google-authenticator.html">Import from Google Authenticator</a> (Transfer accounts QR code)</li>
+          <li><a href="guides/2fas.html">Import from 2FAS Auth</a> (Unencrypted .2fas JSON or otpauth links)</li>
+          <li><a href="guides/aegis.html">Import from Aegis Authenticator</a> (Plain JSON vault)</li>
+          <li><a href="guides/ente-auth.html">Import from Ente Auth</a> (Plain text otpauth links)</li>
+          <li><a href="guides/proton-authenticator.html">Import from Proton Authenticator</a> (Unencrypted JSON backup)</li>
+          <li><a href="guides/bitwarden.html">Import from Bitwarden or Bitwarden Authenticator</a> (Unencrypted JSON)</li>
+        </ul>
+
+        <h2>How do I export my codes to another app?</h2>
+        <p>Open <strong>Settings &gt; Export your codes</strong>. Export is free permanently and gives you three choices:</p>
+        <ul>
+          <li><strong>Encrypted file:</strong> locked with scrypt and AES-256-GCM for long-term backups or moving to another Keytag install.</li>
+          <li><strong>Links file (not encrypted):</strong> one standard <code>otpauth://</code> URI per line, accepted by 2FAS, Ente Auth, Aegis, and most password managers. Delete this file once imported.</li>
+          <li><strong>QR code for each account:</strong> display one QR at a time to scan directly with another app's camera.</li>
+        </ul>
+
+        <h2>Camera permission was denied</h2>
+        <p>Keytag only asks for camera access when you tap "Scan the QR code". If you tapped Don't Allow earlier, open iPhone <strong>Settings &gt; Keytag</strong> and turn on <strong>Camera</strong>. You can also add any code without camera access by tapping <strong>Use a photo or screenshot</strong> or <strong>Type or paste the setup key</strong>.</p>
+
+        <h2>Purchases, Restore, and refunds</h2>
+        <p>Version 1.0 of Keytag has no in-app purchases and all core code features are free forever. If you purchase optional one-time Pro extras in a future version and switch iPhones, open <strong>Settings &gt; Restore purchase</strong> while signed into the same Apple Account. Apple handles all App Store refunds at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p>
+
+        <h2>How do I delete all my data?</h2>
+        <p>To remove a single account, tap <strong>Edit</strong> on the Codes screen. To wipe every code and preference from your iPhone immediately, delete the Keytag app from your Home Screen. Because Keytag stores codes only in your device Keychain, deleting the app removes them completely.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-wordmark">Keytag</div>
+          <p>Free iPhone TOTP two-step sign-in codes with open export and no subscription. Made by Ben Jonas Goedeke. Not affiliated with Google or Microsoft.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Guides and comparisons</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="compare.html">Honest 2FA comparison</a></li>
+            <li><a href="guides/index.html">All 6 import guides</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Legal and help</div>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="terms.html">Terms of use</a></li>
+            <li><a href="support.html">Support and contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ben Jonas Goedeke</span>
+        <span>Updated 3 December 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Import 2FA Codes from 6 Authenticators | Keytag</title>
+  <meta name="description" content="Step-by-step guides to move your 2FA TOTP codes into Keytag on iPhone from Google Authenticator, 2FAS, Aegis, Ente Auth, Proton Authenticator, and Bitwarden.">
+  <meta name="apple-itunes-app" content="app-id=6840353388">
+  <link rel="canonical" href="https://benthepythondev00.github.io/keytag-legal/guides/">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Import 2FA Codes into Keytag (6 Guides)">
+  <meta property="og:description" content="Move your TOTP codes from Google Authenticator, 2FAS, Aegis, Ente Auth, Proton Authenticator, or Bitwarden with no account and no subscription.">
+  <meta property="og:url" content="https://benthepythondev00.github.io/keytag-legal/guides/">
+  <meta property="og:image" content="https://benthepythondev00.github.io/keytag-legal/og-card.png">
+  <link rel="stylesheet" href="../site.css">
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PQG7BMFT');</script>
+  <!-- End Google Tag Manager -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Import 2FA Codes into Keytag",
+    "url": "https://benthepythondev00.github.io/keytag-legal/guides/",
+    "dateModified": "2026-12-03",
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Keytag", "item": "https://benthepythondev00.github.io/keytag-legal/" },
+        { "@type": "ListItem", "position": 2, "name": "Import guides", "item": "https://benthepythondev00.github.io/keytag-legal/guides/" }
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQG7BMFT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand-link" href="../index.html">
+        <img class="brand-icon" src="../icon.png" alt="Keytag app icon" width="34" height="34">
+        <span>Keytag</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../compare.html">Compare</a>
+        <a href="index.html" aria-current="page">Import guides</a>
+        <a href="../support.html">Support</a>
+        <a href="../privacy.html">Privacy</a>
+        <a class="nav-cta" href="https://apps.apple.com/app/id6840353388" data-track="nav_app_store">App Store</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="doc-main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Keytag</a>
+        <span aria-hidden="true">/</span>
+        <span>Import guides</span>
+      </nav>
+
+      <header class="doc-header">
+        <h1>Move your 2FA codes into Keytag</h1>
+        <p class="lead">Six hand-checked migration guides covering every authenticator format Keytag parses. Duplicates already in Keytag are skipped automatically, and every import stays strictly on your iPhone.</p>
+      </header>
+
+      <div class="guide-directory" aria-label="All six import guides">
+        <a class="guide-row" href="google-authenticator.html">
+          <span class="guide-row-title">Google Authenticator</span>
+          <span class="guide-row-format">Transfer QR (otpauth-migration://)</span>
+        </a>
+        <a class="guide-row" href="2fas.html">
+          <span class="guide-row-title">2FAS Auth</span>
+          <span class="guide-row-format">Unencrypted .2fas JSON or otpauth://</span>
+        </a>
+        <a class="guide-row" href="aegis.html">
+          <span class="guide-row-title">Aegis Authenticator</span>
+          <span class="guide-row-format">Unencrypted JSON vault</span>
+        </a>
+        <a class="guide-row" href="ente-auth.html">
+          <span class="guide-row-title">Ente Auth</span>
+          <span class="guide-row-format">Plain text otpauth:// list</span>
+        </a>
+        <a class="guide-row" href="proton-authenticator.html">
+          <span class="guide-row-title">Proton Authenticator</span>
+          <span class="guide-row-format">Unencrypted JSON backup (v1)</span>
+        </a>
+        <a class="guide-row" href="bitwarden.html">
+          <span class="guide-row-title">Bitwarden &amp; Bitwarden Auth</span>
+          <span class="guide-row-format">Unencrypted JSON (TOTP only)</span>
+        </a>
+      </div>
+
+      <article class="doc-body" style="margin-top: 40px;">
+        <h2>Coming from Twilio Authy or Microsoft Authenticator?</h2>
+        <p>Twilio Authy and Microsoft Authenticator do not provide an open file export for third-party TOTP codes. To move from either app cleanly without losing access, open each website's two-step security settings, turn off and re-enable the authenticator app option to show a fresh setup QR code, and scan it directly in Keytag. Keep the old app installed until every account works in Keytag.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-wordmark">Keytag</div>
+          <p>Free iPhone TOTP two-step sign-in codes with open export and no subscription. Made by Ben Jonas Goedeke. Not affiliated with Google or Microsoft.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Guides and comparisons</div>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../compare.html">Honest 2FA comparison</a></li>
+            <li><a href="index.html">All 6 import guides</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Legal and help</div>
+          <ul class="footer-links">
+            <li><a href="../privacy.html">Privacy policy</a></li>
+            <li><a href="../terms.html">Terms of use</a></li>
+            <li><a href="../support.html">Support and contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ben Jonas Goedeke</span>
+        <span>Updated 3 December 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../site.js" defer></script>
+</body>
+</html>

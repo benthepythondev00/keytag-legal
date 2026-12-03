@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Export from Aegis Authenticator to Keytag | Keytag</title>
+  <meta name="description" content="Moving from Android Aegis Authenticator to iPhone? Export your plain Aegis JSON vault and import every TOTP code into Keytag cleanly.">
+  <meta name="apple-itunes-app" content="app-id=6840353388">
+  <link rel="canonical" href="https://benthepythondev00.github.io/keytag-legal/guides/aegis.html">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Move from Aegis Authenticator to Keytag">
+  <meta property="og:description" content="Step-by-step migration from Aegis on Android to Keytag on iPhone using Aegis JSON export.">
+  <meta property="og:url" content="https://benthepythondev00.github.io/keytag-legal/guides/aegis.html">
+  <meta property="og:image" content="https://benthepythondev00.github.io/keytag-legal/og-card.png">
+  <link rel="stylesheet" href="../site.css">
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PQG7BMFT');</script>
+  <!-- End Google Tag Manager -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to export from Aegis Authenticator to Keytag",
+    "description": "Move 2FA TOTP codes from Aegis Authenticator on Android to Keytag on iPhone.",
+    "author": { "@type": "Person", "name": "Ben Jonas Goedeke" },
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "mainEntityOfPage": "https://benthepythondev00.github.io/keytag-legal/guides/aegis.html",
+    "image": "https://benthepythondev00.github.io/keytag-legal/og-card.png",
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Keytag", "item": "https://benthepythondev00.github.io/keytag-legal/" },
+        { "@type": "ListItem", "position": 2, "name": "Import guides", "item": "https://benthepythondev00.github.io/keytag-legal/guides/" },
+        { "@type": "ListItem", "position": 3, "name": "Aegis Authenticator", "item": "https://benthepythondev00.github.io/keytag-legal/guides/aegis.html" }
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQG7BMFT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand-link" href="../index.html">
+        <img class="brand-icon" src="../icon.png" alt="Keytag app icon" width="34" height="34">
+        <span>Keytag</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../compare.html">Compare</a>
+        <a href="index.html" aria-current="page">Import guides</a>
+        <a href="../support.html">Support</a>
+        <a href="../privacy.html">Privacy</a>
+        <a class="nav-cta" href="https://apps.apple.com/app/id6840353388" data-track="nav_app_store">App Store</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="doc-main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Keytag</a>
+        <span aria-hidden="true">/</span>
+        <a href="index.html">Import guides</a>
+        <span aria-hidden="true">/</span>
+        <span>Aegis Authenticator</span>
+      </nav>
+
+      <header class="doc-header">
+        <h1>Move from Aegis Authenticator to Keytag</h1>
+        <p class="doc-date">Checked 3 December 2026</p>
+        <p class="lead">Aegis is Android-only, so switching to iPhone is one of the most common reasons people move their vault. Keytag reads Aegis's plain JSON vault format directly, preserving issuer, account name, digits, period, and hash algorithm.</p>
+      </header>
+
+      <article class="doc-body">
+        <dl class="spec-dl">
+          <div>
+            <dt>Format read</dt>
+            <dd>Unencrypted Aegis JSON vault (<code>header</code> + <code>db.entries</code>)</dd>
+          </div>
+          <div>
+            <dt>Encrypted vaults</dt>
+            <dd>Detected cleanly; uncheck Encrypt when exporting</dd>
+          </div>
+          <div>
+            <dt>Also works with</dt>
+            <dd>Plain <code>otpauth://</code> text export from Aegis</dd>
+          </div>
+        </dl>
+
+        <h2>Step 1: Export a plain JSON vault from Aegis on Android</h2>
+        <ol>
+          <li>Open Aegis Authenticator on your Android phone.</li>
+          <li>Tap the three-dot menu and go to <strong>Settings &gt; Import &amp; Export &gt; Export</strong>.</li>
+          <li>Select <strong>Aegis (JSON)</strong> (or <strong>Plain text</strong> for <code>otpauth://</code> links) and uncheck <strong>Encrypt the vault</strong> for this one-time transfer.</li>
+          <li>Save the JSON file locally on your Android device.</li>
+        </ol>
+
+        <h2>Step 2: Transfer the file to your iPhone</h2>
+        <ol>
+          <li>Copy the exported file to your iPhone using a direct USB cable via a computer, a local file transfer tool, or a private folder you control. Avoid sending unencrypted 2FA files over standard email or chat.</li>
+          <li>Save the file under <strong>On My iPhone</strong> in the iOS Files app.</li>
+        </ol>
+
+        <h2>Step 3: Import into Keytag and wipe the temporary file</h2>
+        <ol>
+          <li>Open Keytag on your iPhone and open your exported file. Keytag identifies the Aegis JSON vault shape automatically, imports every TOTP entry, and skips duplicates.</li>
+          <li>If you chose an encrypted Aegis vault by mistake, Keytag detects the encrypted header and lets you know so you can export an unencrypted copy.</li>
+          <li>Check two or three live 6-digit codes against Aegis on your Android phone to confirm they match.</li>
+          <li>Delete the unencrypted JSON file from both your Android device and your iPhone (including <strong>Recently Deleted</strong> in Files).</li>
+        </ol>
+
+        <div class="warn-box">
+          <p><strong>What gets skipped:</strong> Non-TOTP entries in Aegis (HOTP, Steam, Yandex, or Motp) are skipped cleanly with a note while every standard TOTP code imports normally.</p>
+        </div>
+
+        <p class="note">Not affiliated with Aegis. Other guides: <a href="google-authenticator.html">Google Authenticator</a>, <a href="2fas.html">2FAS Auth</a>, <a href="ente-auth.html">Ente Auth</a>, <a href="proton-authenticator.html">Proton Authenticator</a>, <a href="bitwarden.html">Bitwarden</a>.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-wordmark">Keytag</div>
+          <p>Free iPhone TOTP two-step sign-in codes with open export and no subscription. Made by Ben Jonas Goedeke. Not affiliated with Google or Microsoft.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Guides and comparisons</div>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../compare.html">Honest 2FA comparison</a></li>
+            <li><a href="index.html">All 6 import guides</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Legal and help</div>
+          <ul class="footer-links">
+            <li><a href="../privacy.html">Privacy policy</a></li>
+            <li><a href="../terms.html">Terms of use</a></li>
+            <li><a href="../support.html">Support and contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ben Jonas Goedeke</span>
+        <span>Updated 3 December 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../site.js" defer></script>
+</body>
+</html>
